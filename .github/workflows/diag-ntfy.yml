@@ -7,6 +7,11 @@ jobs:
       - env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
+          python3 -c '
+          import os, requests
+          r = requests.post("https://ntfy.sh/", json={"topic": os.environ["NTFY_TOPIC"], "title": "Reel je na IG", "message": "TEST: Je venku: Hledám poslední optimismus. Sdílej ho do story.", "priority": 4, "tags": ["movie_camera"], "click": "https://www.instagram.com/2050_podcast/"}, timeout=30)
+          print("test ok", r.ok)
+          '
           echo "topic hash: $(printf %s "$NTFY_TOPIC" | sha256sum | cut -c1-8)"
           curl -s "https://ntfy.sh/$NTFY_TOPIC/json?poll=1&since=all" | python3 -c '
           import sys, json, datetime as d
