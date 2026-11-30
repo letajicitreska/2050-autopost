@@ -1,0 +1,17 @@
+name: diag-ntfy
+on: workflow_dispatch
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          echo "topic hash: $(printf %s "$NTFY_TOPIC" | sha256sum | cut -c1-8)"
+          curl -s "https://ntfy.sh/$NTFY_TOPIC/json?poll=1&since=all" | python3 -c '
+          import sys, json, datetime as d
+          for l in sys.stdin:
+              m = json.loads(l)
+              if m.get("event") == "message":
+                  print(d.datetime.fromtimestamp(m["time"], d.timezone.utc).isoformat(), "|", m.get("title"), "|", m.get("priority"), "|", m.get("message","")[:60])
+          '
