@@ -14,6 +14,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write   # spouští post.yml, když je reel splatný
 
 jobs:
   remind:
@@ -27,6 +28,23 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
+      - name: Spustit publikaci, pokud je reel splatný
+        # GitHub cron publikaci spouští s až několikahodinovým zpožděním (30. 11. reel vyšel
+        # místo 19:00 až 22:14). Tenhle workflow spouští cron-job.org spolehlivě každých 5 min,
+        # proto odsud post.yml nakopne, jakmile má schválená položka čas publikace.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if python3 -c '
+          import json, datetime as d, sys
+          now = d.datetime.now(d.timezone.utc)
+          items = json.load(open("plan/schedule.json"))["items"]
+          due = [i["id"] for i in items if i.get("status") == "approved" and d.datetime.fromisoformat(i["publish_at"]).astimezone(d.timezone.utc) <= now]
+          print("splatné:", due)
+          sys.exit(0 if due else 1)
+          '; then
+            gh workflow run post.yml --ref main -R "$GITHUB_REPOSITORY" && echo "post.yml spuštěn"
+          fi
       - name: Poslat splatné připomínky
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
