@@ -48,7 +48,7 @@ jobs:
       - name: Poslat splatné připomínky
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          WAIT_MIN: ${{ github.event_name == 'schedule' && '320' || '0' }}
+          WAIT_MIN: '0'   # nečekat: dlouhé čekání by blokovalo pětiminutové běhy z cron-job.org (sdílená concurrency)
         run: python scripts/reminders.py
       - name: Uložit stav
         if: always()
