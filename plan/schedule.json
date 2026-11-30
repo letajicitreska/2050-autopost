@@ -473,13 +473,19 @@
         "#klima",
         "#dankortus"
       ],
-      "status": "approved",
+      "status": "posted",
       "collaborators": [
         "klimatomluva"
       ],
       "yt_video_id": "OYHZkd2-x8E",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-11-30T18:00:00+00:00"
+      "yt_publish_at": "2026-11-30T18:00:00+00:00",
+      "ig_media_id": "18238314760324260",
+      "ig_collaborators": [
+        "klimatomluva",
+        "faktaoklimatu"
+      ],
+      "posted_at": "2026-11-30T21:14:26.888591+00:00"
     },
     {
       "id": "116-3-rada-pro-starosty",
