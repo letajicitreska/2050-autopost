@@ -773,6 +773,81 @@
       ],
       "yt_video_id": "TfipYtezcPg",
       "posted_at": "2026-12-02T12:30:05.386304+00:00"
+    },
+    {
+      "id": "119-1_cena-plynu-za-20-let",
+      "episode": 119,
+      "file": "119_1_cena-plynu-za-20-let.mp4",
+      "cover_file": "119_1_cena-plynu-za-20-let_cover.jpg",
+      "publish_at": "2026-12-15T18:00:00+00:00",
+      "caption_ig": "Kolik bude stát plyn v roce 2046? Zkuste si nejdřív představit, že jste v roce 2006 a tipujete dnešní ceny plynu a elektřiny.\n\nPřesně tohle cvičení dělá každá domácnost, která vybírá nový kotel nebo tepelné čerpadlo. Dobrá zpráva: čistá opatření dnes často dávají smysl i ekonomicky, nejen kvůli dobrému pocitu, že se nic nepálí.\n\nEpizoda 119: https://2050podcast.cz/epizody/119",
+      "title_yt": "Tipněte si cenu plynu za 20 let | Podcast 2050",
+      "desc_yt": "Jak odhadnout ceny energií na 20 let dopředu a proč čistá opatření dnes často dávají smysl i ekonomicky. Kateřina Kolouch Grabovská a Jakub Komárek z Faktů o klimatu. Celá epizoda: https://2050podcast.cz/epizody/119 #Shorts",
+      "tags_yt": [
+        "ceny energií",
+        "tepelné čerpadlo",
+        "dekarbonizace domácností",
+        "Fakta o klimatu",
+        "podcast 2050"
+      ],
+      "hashtags": [
+        "#podcast2050",
+        "#energie",
+        "#cenyenergii",
+        "#tepelnecerpadlo",
+        "#faktaoklimatu"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "119-2_solary-na-strese",
+      "episode": 119,
+      "file": "119_2_solary-na-strese.mp4",
+      "cover_file": "119_2_solary-na-strese_cover.jpg",
+      "publish_at": "2026-12-27T18:00:00+00:00",
+      "caption_ig": "Soláry na střeše se vyplatí hlavně tehdy, když tu elektřinu doma opravdu spotřebujete: tepelné čerpadlo, ohřev vody, elektroauto. (Nebo bazén. Nízkoemisní, samozřejmě.)\n\nJen na běžnou spotřebu a bez dotace počáteční investice spíš převáží. Ideální sen? Soláry, tepelné čerpadlo a elektroauto.\n\nKateřina Kolouch Grabovská a Jakub Komárek z Faktů o klimatu v epizodě 119.",
+      "title_yt": "Kdy se vyplatí soláry na střeše | Podcast 2050",
+      "desc_yt": "Fotovoltaika se vyplatí hlavně, když elektřinu doma spotřebujete – s tepelným čerpadlem nebo elektroautem. Kateřina Kolouch Grabovská a Jakub Komárek z Faktů o klimatu. Celá epizoda: https://2050podcast.cz/epizody/119 #Shorts",
+      "tags_yt": [
+        "fotovoltaika",
+        "soláry",
+        "elektroauto",
+        "tepelné čerpadlo",
+        "podcast 2050"
+      ],
+      "hashtags": [
+        "#podcast2050",
+        "#fotovoltaika",
+        "#solary",
+        "#elektroauto",
+        "#faktaoklimatu"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "119-3_kotel-pres-100",
+      "episode": 119,
+      "file": "119_3_kotel-pres-100.mp4",
+      "cover_file": "119_3_kotel-pres-100_cover.jpg",
+      "publish_at": "2027-01-05T18:00:00+00:00",
+      "caption_ig": "85 % → přes 100 %.\n\nTak se posunula účinnost plynových kotlů. Nové kotle využijí i energii vodní páry, a proto jim vychází přes sto procent.\n\nA proč o tom mluvíme v podcastu o dekarbonizaci? Protože vyšší účinnost je dekarbonizace sama o sobě. U chudších domácností dává smysl i výměna starého kotle na uhlí za nový na dřevo.\n\nCelá epizoda: https://2050podcast.cz/epizody/119",
+      "title_yt": "Kotel s účinností přes 100 % | Podcast 2050",
+      "desc_yt": "Proč mají nové plynové kotle účinnost přes 100 % a proč je vyšší účinnost dekarbonizace sama o sobě. Kateřina Kolouch Grabovská a Jakub Komárek z Faktů o klimatu. Celá epizoda: https://2050podcast.cz/epizody/119 #Shorts",
+      "tags_yt": [
+        "kotel",
+        "vytápění",
+        "účinnost",
+        "dekarbonizace domácností",
+        "podcast 2050"
+      ],
+      "hashtags": [
+        "#podcast2050",
+        "#vytapeni",
+        "#kotel",
+        "#energie",
+        "#faktaoklimatu"
+      ],
+      "status": "approved"
     }
   ]
 }
