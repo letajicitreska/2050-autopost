@@ -797,7 +797,10 @@
         "#tepelnecerpadlo",
         "#faktaoklimatu"
       ],
-      "status": "approved"
+      "status": "approved",
+      "collaborators": [
+        "bubenecskekotatko"
+      ]
     },
     {
       "id": "119-2_solary-na-strese",
@@ -822,7 +825,10 @@
         "#elektroauto",
         "#faktaoklimatu"
       ],
-      "status": "approved"
+      "status": "approved",
+      "collaborators": [
+        "bubenecskekotatko"
+      ]
     },
     {
       "id": "119-3_kotel-pres-100",
@@ -847,7 +853,10 @@
         "#energie",
         "#faktaoklimatu"
       ],
-      "status": "approved"
+      "status": "approved",
+      "collaborators": [
+        "bubenecskekotatko"
+      ]
     }
   ]
 }
