@@ -31,3 +31,12 @@ Závěry (malý vzorek, jen orientačně):
 Chybí: manuální reels pro srovnání s autoposty (metrics.py sleduje jen položky s ig_media_id ze schedule.json). Doplnit: buď rozšířit metrics.py o načtení všech reels účtu @2050_podcast (příznak manual), nebo dodat seznam/odkazy na ruční reels.
 Aktualizováno 2026-12-02 (původní věta z 2026-12-01: report zobrazen, 13 reels s daty, sběr malý a zmatený, úpravu skillu nenavrhuji).
 Opakovaný běh 2026-12-02 (na Petrovo vyžádání): data beze změny, přidán nález k ručnímu 118-0, úpravu skillu stále nenavrhuji.
+
+Srovnání autopost vs. ruční reels (IG, mediány; snapshot 2026-12-02, po rozšíření sběru o ruční reels; 187 ručních IG reels od 2022, 85 ručních YT videí)
+Skupina | počet | reach | views | lajky | prům. sledování
+Autopost 25.10.-30.11.2026 | 14 | 430 | 544 | 6 | 7,0 s
+Ruční 1/2025-7/2026 | 70 | 367 | 519 | 7,5 | 6,0 s
+Ruční 8-11/2026 | 25 | 779 | 1062 | 17 | 7,6 s
+Nejsilnější ruční: 3.9.2026 živé natáčení s Klimatomluvou (reach 13775), 24.9.2026 dezinformace (10008), 8.9.2026 oblíbený antiklimatický argument (8068), 25.11.2026 118-0 promo Romancov (1426, prům. sledování 15 s).
+Závěr: autopost je na úrovni běžných ručních reels z let 2025-2026; ruční reels od srpna 2026 jsou zhruba 2x silnější, táhnou je hlavně živá natáčení a dezinformační témata. Pozor: reach před 11/2024 je v datech ~0 (srovnávat views), hity táhnou mediány a vzorek autopostů je malý. YT ruční: medián 188 zhlédnutí, nejvyšší 7664.
+Ve snapshotu je ještě rozpor v časech: 4 autoposty vyšly na IG až 21-23 UTC místo 18:00 (zpoždění GitHub cronu), čas postování proto zatím nelze vyhodnotit.
