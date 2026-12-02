@@ -766,7 +766,13 @@
         "#energie",
         "#faktaoklimatu"
       ],
-      "status": "approved"
+      "status": "posted",
+      "ig_media_id": "17997438872901758",
+      "ig_collaborators": [
+        "faktaoklimatu"
+      ],
+      "yt_video_id": "TfipYtezcPg",
+      "posted_at": "2026-12-02T12:30:05.386304+00:00"
     }
   ]
 }
