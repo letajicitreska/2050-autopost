@@ -1,0 +1,18 @@
+name: tmp-rss
+on:
+  push:
+    paths: ['.github/workflows/tmp-rss.yml']
+  workflow_dispatch:
+jobs:
+  rss:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sL https://anchor.fm/s/1039e0eb8/podcast/rss -o rss.xml
+          python3 - <<'PY'
+          import re
+          t=open('rss.xml').read()
+          for it in re.findall(r'<item>(.*?)</item>',t,re.S)[:2]:
+              ti=re.search(r'<title>(.*?)</title>',it,re.S).group(1)
+              print('TITLE', ti[:100]); print('URL', re.search(r'<enclosure url="([^"]+)"',it).group(1))
+          PY
