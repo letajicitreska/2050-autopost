@@ -1,1 +1,31 @@
-2026-12-01: Měsíční report reels 2050 zobrazen (13 reels s daty; sběr dat malý a zmatený, collab ani načasování se nedají oddělit od tématu; úpravu skillu zatím nenavrhuji).
+Měsíční report reels Podcastu 2050 – prosinec 2026 (data ze 2. 12. 2026)
+UPOZORNĚNÍ: report zahrnuje jen reels publikované přes autopost (14 ks). Reels dávané ručně zatím v datech nejsou, takže srovnání manuální vs. auto chybí. Je potřeba je doplnit (viz konec).
+
+Reel | publikace (UTC) | IG reach | IG views | lajky | sdílení | prům. čas (s) | YT views
+116-1 moderní technika | 25.10. 18:00 | 969 | 1089 | 11 | 0 | 17,9 | 74
+117-0 promo | 26.10. 16:00 | 433 | 566 | 18 | 0 | 6,4 | 586
+114-1 osm bomb | 28.10. | 163 | 224 | 1 | 0 | 4,0 | 157
+113-6 třídit plasty | 31.10. | 397 | 549 | 17 | 24 | 9,2 | 373
+112-1 uhlíkové clo | 3.11. | 179 | 214 | 3 | 0 | 4,3 | 436
+77-3 hosti | 6.11. | 249 | 326 | 5 | 0 | 5,3 | 331
+117-1 obětní beránek | 9.11. | 478 | 566 | 4 | 0 | 7,1 | 360
+114-2 Česko dvakrát rychleji | 12.11. | 367 | 500 | 8 | 1 | 7,0 | 75
+109-2 energy-only market | 15.11. | 466 | 615 | 5 | 0 | 5,0 | 148
+117-4 proč brzdí ETS | 18.11. | 488 | 637 | 7 | 2 | 7,0 | 301
+116-2 kolik kraj platí | 21.11. | 483 | 608 | 11 | 0 | 8,0 | 150
+77-2 spálený les | 24.11. | 224 | 287 | 4 | 0 | 7,0 | 197
+110-2 derating factor | 27.11. | 435 | 536 | 7 | 1 | 6,5 | 68
+113-5 poslední optimismus | 30.11. | 424 | 529 | 5 | 1 | 8,5 | 64
+(poslední reels mají zatím neustálená čísla)
+
+Závěry (malý vzorek, jen orientačně):
+- Nejlepší reach a sledování: 116-1 – konkrétní příběh s paradoxem (tepelné čerpadlo bez zateplení), ~18 s průměrně, dvojnásobek ostatních.
+- Sdílení: skoro jen 113-6 (24 sdílení) – háček ve tvaru rozšířeného mínění, které si lidé chtějí poslat. Jeden případ.
+- Nejslabší: 114-1 a 112-1 (reach pod 200) – abstraktní číslo nebo odborný pojem bez příběhu.
+- YouTube se chová jinak než IG (nejvíc promo 586 a 112-1 436, které jsou na IG slabé); časování ani háček z YT nelze odvozovat.
+- Čas: téměř vše 18:00 UTC, různé dny; den a hodinu nelze oddělit od tématu. Návrh: držet 18:00 UTC a jeden týden zkusit jiný čas (např. 12:00 UTC).
+- Výroba: víc konkrétních příběhů a paradoxů v prvních vteřinách, méně holých čísel a pojmů; háček jako otázka nebo mylné mínění.
+- Úpravu skillu podcast-reels zatím nenavrhuji.
+
+Chybí: manuální reels pro srovnání s autoposty (metrics.py sleduje jen položky s ig_media_id ze schedule.json). Doplnit: buď rozšířit metrics.py o načtení všech reels účtu @2050_podcast (příznak manual), nebo dodat seznam/odkazy na ruční reels.
+Aktualizováno 2026-12-02 (původní věta z 2026-12-01: report zobrazen, 13 reels s daty, sběr malý a zmatený, úpravu skillu nenavrhuji).
