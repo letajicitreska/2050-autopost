@@ -25,7 +25,9 @@ Závěry (malý vzorek, jen orientačně):
 - YouTube se chová jinak než IG (nejvíc promo 586 a 112-1 436, které jsou na IG slabé); časování ani háček z YT nelze odvozovat.
 - Čas: téměř vše 18:00 UTC, různé dny; den a hodinu nelze oddělit od tématu. Návrh: držet 18:00 UTC a jeden týden zkusit jiný čas (např. 12:00 UTC).
 - Výroba: víc konkrétních příběhů a paradoxů v prvních vteřinách, méně holých čísel a pojmů; háček jako otázka nebo mylné mínění.
+- Ruční 118-0 promo (Romancov naživo, YT 25.11. 12:25 UTC): 6195 YT views, tedy řádově víc než autoposty (64–586); IG čísla nejsou (ruční IG, bez přístupu přes API). Jeden případ, láká hosta/aktuální téma, ne čas.
 - Úpravu skillu podcast-reels zatím nenavrhuji.
 
 Chybí: manuální reels pro srovnání s autoposty (metrics.py sleduje jen položky s ig_media_id ze schedule.json). Doplnit: buď rozšířit metrics.py o načtení všech reels účtu @2050_podcast (příznak manual), nebo dodat seznam/odkazy na ruční reels.
 Aktualizováno 2026-12-02 (původní věta z 2026-12-01: report zobrazen, 13 reels s daty, sběr malý a zmatený, úpravu skillu nenavrhuji).
+Opakovaný běh 2026-12-02 (na Petrovo vyžádání): data beze změny, přidán nález k ručnímu 118-0, úpravu skillu stále nenavrhuji.
