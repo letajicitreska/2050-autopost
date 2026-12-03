@@ -648,14 +648,21 @@
         "#energetika",
         "#faktaoklimatu"
       ],
-      "status": "approved",
+      "status": "posted",
       "collaborators": [
         "dikyzemuzem",
         "michael.romancov"
       ],
       "yt_video_id": "18WVSDNnCeo",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-12-03T18:00:00+00:00"
+      "yt_publish_at": "2026-12-03T18:00:00+00:00",
+      "ig_media_id": "18122157284102756",
+      "ig_collaborators": [
+        "dikyzemuzem",
+        "michael.romancov",
+        "faktaoklimatu"
+      ],
+      "posted_at": "2026-12-03T18:01:47.592642+00:00"
     },
     {
       "id": "118-3-cert-a-dabel",
