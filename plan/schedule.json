@@ -572,10 +572,15 @@
         "#atlasklimatickézměny",
         "#faktaoklimatu"
       ],
-      "status": "approved",
+      "status": "posted",
       "yt_video_id": "lvMUNoswYhg",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-12-06T18:00:00+00:00"
+      "yt_publish_at": "2026-12-06T18:00:00+00:00",
+      "ig_media_id": "18136640870498067",
+      "ig_collaborators": [
+        "faktaoklimatu"
+      ],
+      "posted_at": "2026-12-06T18:01:31.168101+00:00"
     },
     {
       "id": "109-3-kdo-to-zaplati",
