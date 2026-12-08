@@ -605,7 +605,10 @@
         "#energetika",
         "#faktaoklimatu"
       ],
-      "status": "approved"
+      "status": "approved",
+      "yt_video_id": "2rM01CQexV4",
+      "yt_prestaged": true,
+      "yt_publish_at": "2026-12-09T18:00:00+00:00"
     },
     {
       "id": "110-3-plyn-uz-navzdy",
