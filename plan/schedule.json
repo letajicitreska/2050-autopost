@@ -638,10 +638,15 @@
         "#energetika",
         "#faktaoklimatu"
       ],
-      "status": "approved",
+      "status": "posted",
       "yt_video_id": "M_NR0LJdv_w",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-12-12T18:00:00+00:00"
+      "yt_publish_at": "2026-12-12T18:00:00+00:00",
+      "ig_media_id": "18658491718053619",
+      "ig_collaborators": [
+        "faktaoklimatu"
+      ],
+      "posted_at": "2026-12-12T18:03:03.462151+00:00"
     },
     {
       "id": "118-1-kdyz-svet-jel-na-drevo",
