@@ -1034,6 +1034,29 @@
         "#klima"
       ],
       "status": "approved"
+    },
+    {
+      "id": "108-1-mrtva-planeta",
+      "episode": 108,
+      "file": "108_mrtva-planeta.mp4",
+      "cover_file": "108_mrtva-planeta_cover.jpg",
+      "publish_at": "2027-01-02T18:00:00+00:00",
+      "caption_ig": "Na mrtvé planetě žádná ekonomika není. Ondráš Přibyla k tomu, proč je klima v první řadě ekonomický problém, otázka nákladů.\n\nEpizoda 108: Ke kořenům ESG",
+      "title_yt": "Na mrtvé planetě není ekonomika | Podcast 2050",
+      "desc_yt": "Proč je klima v první řadě ekonomický problém. Ondráš Přibyla, Ke kořenům ESG. Celá epizoda: https://2050podcast.cz/epizody/108 #Shorts",
+      "tags_yt": [
+        "ESG",
+        "klima a ekonomika",
+        "Ondráš Přibyla",
+        "podcast 2050"
+      ],
+      "hashtags": [
+        "#podcast2050",
+        "#faktaoklimatu",
+        "#esg",
+        "#klima"
+      ],
+      "status": "approved"
     }
   ]
 }
