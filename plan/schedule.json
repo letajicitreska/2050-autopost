@@ -714,13 +714,19 @@
         "#tepelnecerpadlo",
         "#faktaoklimatu"
       ],
-      "status": "approved",
+      "status": "posted",
       "collaborators": [
         "bubenecskekotatko"
       ],
       "yt_video_id": "Grkp70azXg4",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-12-15T18:00:00+00:00"
+      "yt_publish_at": "2026-12-15T18:00:00+00:00",
+      "ig_media_id": "18389345752235289",
+      "ig_collaborators": [
+        "bubenecskekotatko",
+        "faktaoklimatu"
+      ],
+      "posted_at": "2026-12-15T18:01:08.192303+00:00"
     },
     {
       "id": "120-0-promo",
