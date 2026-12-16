@@ -751,14 +751,17 @@
         "#klimatickadiplomacie",
         "#klima"
       ],
-      "status": "approved",
+      "status": "posted",
       "collaborators": [
         "romi.in.polycrisis",
         "ellebarbora"
       ],
       "yt_video_id": "wCXrROT_w_o",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-12-16T09:00:00+00:00"
+      "yt_publish_at": "2026-12-16T09:00:00+00:00",
+      "ig_media_id": "18142263685785587",
+      "collab_error": "publikováno bez collabu: 400 {\"error\":{\"message\":\"Invalid user id\",\"type\":\"OAuthException\",\"code\":110,\"error_subcode\":2207018,\"is_transient\":false,\"error_user_title\":\"Cannot load user with a private profile or invalid username\",\"error_user_msg\":\"The following user(s) cannot be accessed: ellebarbora\",\"fbtrace_id\":\"AG7cQT_f6zq-_g",
+      "posted_at": "2026-12-16T09:00:48.479463+00:00"
     },
     {
       "id": "118-3-cert-a-dabel",
