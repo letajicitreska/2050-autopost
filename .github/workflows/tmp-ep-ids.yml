@@ -7,15 +7,10 @@ jobs:
     steps:
       - run: |
           curl -sL -A "Mozilla/5.0" https://open.spotify.com/embed/show/4vhMfZxkN7iUGQMVqEvOO8 -o s.html
-          python3 - <<'PY'
-          import re,json
-          h=open('s.html').read()
-          m=re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>',h,re.S)
-          d=json.loads(m.group(1))
-          ent=d['props']['pageProps']['state']['data']['entity']
-          for t in ent.get('trackList',[])[:3]:
-              print(t.get('title'),'|',t.get('uri'))
-          PY
+          echo "size $(wc -c < s.html)"
+          grep -o 'spotify:episode:[A-Za-z0-9]\{22\}' s.html | sort -u | head -5
+          grep -o '"title":"[^"]*"' s.html | head -5
+          grep -o 'episode/[A-Za-z0-9]\{22\}' s.html | sort -u | head -5
           curl -sL https://anchor.fm/s/1039e0eb8/podcast/rss -o r.xml
           python3 - <<'PY'
           import re
