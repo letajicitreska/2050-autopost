@@ -1,0 +1,27 @@
+name: tmp-ep-ids
+on: [push, workflow_dispatch]
+jobs:
+  ids:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, 'tmp-ep-ids')
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sL -A "Mozilla/5.0" https://open.spotify.com/embed/show/4vhMfZxkN7iUGQMVqEvOO8 -o s.html
+          python3 - <<'PY'
+          import re,json
+          h=open('s.html').read()
+          m=re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>',h,re.S)
+          d=json.loads(m.group(1))
+          ent=d['props']['pageProps']['state']['data']['entity']
+          for t in ent.get('trackList',[])[:3]:
+              print(t.get('title'),'|',t.get('uri'))
+          PY
+          curl -sL https://anchor.fm/s/1039e0eb8/podcast/rss -o r.xml
+          python3 - <<'PY'
+          import re
+          x=open('r.xml').read()
+          for it in re.findall(r'<item>(.*?)</item>',x,re.S)[:2]:
+              t=re.search(r'<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?</title>',it).group(1)
+              e=re.search(r'<enclosure url="([^"]+)"',it).group(1)
+              print(t,'|',e)
+          PY
