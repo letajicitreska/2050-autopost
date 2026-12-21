@@ -828,10 +828,15 @@
         "#obce",
         "#faktaoklimatu"
       ],
-      "status": "approved",
+      "status": "posted",
       "yt_video_id": "WohKuJzMMiA",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-12-21T18:00:00+00:00"
+      "yt_publish_at": "2026-12-21T18:00:00+00:00",
+      "ig_media_id": "18120622262115664",
+      "ig_collaborators": [
+        "faktaoklimatu"
+      ],
+      "posted_at": "2026-12-21T18:01:59.651741+00:00"
     },
     {
       "id": "117-3-podnik-zavre",
