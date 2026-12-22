@@ -862,7 +862,10 @@
         "#průmysl",
         "#faktaoklimatu"
       ],
-      "status": "approved"
+      "status": "approved",
+      "yt_video_id": "rXfEifw9VQw",
+      "yt_prestaged": true,
+      "yt_publish_at": "2026-12-23T18:00:00+00:00"
     },
     {
       "id": "120-1-tresnicka-na-dortu",
