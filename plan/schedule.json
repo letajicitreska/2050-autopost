@@ -895,14 +895,21 @@
         "#klimatickadiplomacie",
         "#osn"
       ],
-      "status": "approved",
+      "status": "posted",
       "collaborators": [
         "amo.cz",
         "romi.in.polycrisis"
       ],
       "yt_video_id": "pR576CJ9dmo",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-12-27T18:00:00+00:00"
+      "yt_publish_at": "2026-12-27T18:00:00+00:00",
+      "ig_media_id": "18152563336571890",
+      "ig_collaborators": [
+        "amo.cz",
+        "romi.in.polycrisis",
+        "faktaoklimatu"
+      ],
+      "posted_at": "2026-12-27T18:00:59.246150+00:00"
     },
     {
       "id": "118-2-just-in-case",
