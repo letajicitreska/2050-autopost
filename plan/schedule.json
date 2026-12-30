@@ -936,14 +936,21 @@
         "#obchod",
         "#faktaoklimatu"
       ],
-      "status": "approved",
+      "status": "posted",
       "collaborators": [
         "dikyzemuzem",
         "michael.romancov"
       ],
       "yt_video_id": "9cNeotPwx6E",
       "yt_prestaged": true,
-      "yt_publish_at": "2026-12-30T18:00:00+00:00"
+      "yt_publish_at": "2026-12-30T18:00:00+00:00",
+      "ig_media_id": "18145894606652482",
+      "ig_collaborators": [
+        "dikyzemuzem",
+        "michael.romancov",
+        "faktaoklimatu"
+      ],
+      "posted_at": "2026-12-30T18:06:16.820249+00:00"
     },
     {
       "id": "120-2-lepsi-zadna-dohoda",
