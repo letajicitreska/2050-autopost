@@ -1,0 +1,24 @@
+Měsíční report reels Podcastu 2050 – leden 2027 (snapshot 2026-12-31 13:28 UTC; 26 autopostů s IG daty, 187 ručních IG reels od 2022)
+
+Srovnání (IG, mediány)
+Skupina | počet | reach | views | lajky | sdílení | prům. sledování
+Autopost celkem (25.10.-30.12.2026) | 26 | 487 | 620 | 8 | 0 | 7,0 s
+ - říjen-listopad | 14 | 444 | 564 | 6,5 | 0 | 
+ - prosinec | 12 | 680 | 897 | 11,5 | 0,5 |
+Ruční 1/2025-7/2026 | 70 | 367 | 519 | 7,5 | 0 | 6,0 s
+Ruční 8-11/2026 | 25 | 779 | 1069 | 17 | 1 | 7,7 s
+Ruční v prosinci 2026: žádný nový v datech.
+YouTube autoposty: medián 362 zhlédnutí; ruční 118-0 promo 6340.
+
+Top autoposty (reach): 118-2 just in case 3553 (21,7 s sledování), 118-1 dřevo 2279 (18,4 s), 118-3 čert a ďábel 1912 (15,6 s), 120-0 promo 1212, 116-1 moderní technika 969.
+Společné: konkrétní příběh/paradox v prvních vteřinách, ep. 118 s Romancovem (collab s hostem i @dikyzemuzem); sledování 15-22 s oproti 5-8 s u zbytku.
+
+Collab s dalším účtem vs. bez (medián reach/views): 8 ks 946/1397 vs. 18 ks 473/582. Pozor: 118 a promo s hosty jsou zároveň nejsilnější obsah, takže collab a téma nelze oddělit.
+Načas (do 15 min) vs. pozdě: 17 ks 552/735 vs. 9 ks 401/552 (pozdní = říjen-listopad, před cron-job.org; od prosince vychází včas, 19:00 pražského času). Rozdíl je spíš stářím a tématem, čas nelze čistě vyhodnotit.
+Ep. 118 (3 ks) 2279 vs. ostatní (23 ks) 474.
+
+Závěr: prosincové autoposty jsou o ~50 % nad říjnem-listopadem (reach 680 vs. 444), tahem jsou hlavně reels 118 a promo s hosty; bez nich je úroveň ~470. Skupiny jsou malé (pod 8 u většiny řezů), silné závěry nedělat.
+Návrh času: držet 19:00 pražského času, teď už konzistentně, takže den/hodinu jde po pár týdnech porovnat; jeden týden zkusit jiný slot (např. 12:00) jen jako test.
+Návrh výroby: víc příběhů a paradoxů, háček v první větě, u hostovských epizod collab s hostem; méně holých čísel a pojmů.
+Úpravu skillu podcast-reels nenavrhuji (nedostatečný vzorek pro změnu pravidel).
+Fronta: 18 approved, 2.1.-20.2.2027.
