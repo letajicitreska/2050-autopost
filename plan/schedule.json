@@ -978,7 +978,10 @@
       "status": "approved",
       "collaborators": [
         "amo.cz"
-      ]
+      ],
+      "yt_video_id": "Hw8xGJoFz4k",
+      "yt_prestaged": true,
+      "yt_publish_at": "2027-01-02T18:00:00+00:00"
     },
     {
       "id": "119-3_kotel-pres-100",
